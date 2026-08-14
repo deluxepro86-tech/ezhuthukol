@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About | EZHUTHUKOL</title>
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</head>
+
+<style>
+
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+#particles{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-2;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+.logo-box img{
+width:180px;
+height:180px;
+object-fit:cover;
+border-radius:50%;
+border:4px solid gold;
+box-shadow:0 0 40px gold;
+}
+
+.hero h3{
+letter-spacing:8px;
+color:#00ffff;
+margin-top:20px;
+}
+
+.hero h1{
+font-size:6rem;
+font-weight:900;
+background:linear-gradient(90deg,#00ffff,#ffffff,#ffd700);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-top:15px;
+}
+
+.tagline{
+font-size:1.2rem;
+max-width:700px;
+margin:auto;
+margin-top:20px;
+line-height:1.8;
+color:#d8d8d8;
+}
+
+.glow{
+position:absolute;
+border-radius:50%;
+filter:blur(120px);
+}
+
+.glow1{
+width:350px;
+height:350px;
+background:cyan;
+top:10%;
+left:-100px;
+animation:float 8s infinite linear;
+}
+
+.glow2{
+width:350px;
+height:350px;
+background:gold;
+bottom:0;
+right:-100px;
+animation:float2 10s infinite linear;
+}
+
+@keyframes float{
+50%{
+transform:translateY(100px);
+}
+}
+
+@keyframes float2{
+50%{
+transform:translateY(-100px);
+}
+}
+
+section{
+padding:120px 10%;
+}
+
+.founder-card{
+display:flex;
+gap:60px;
+align-items:center;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(20px);
+padding:50px;
+border-radius:30px;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.founder-image img{
+width:320px;
+height:320px;
+object-fit:cover;
+border-radius:50%;
+border:5px solid gold;
+box-shadow:0 0 50px gold;
+}
+
+.founder-content h5{
+color:cyan;
+letter-spacing:5px;
+}
+
+.founder-content h2{
+font-size:3rem;
+margin:10px 0;
+}
+
+.founder-content p{
+line-height:2;
+color:#ddd;
+}
+
+.quote{
+margin-top:25px;
+padding:20px;
+background:rgba(255,215,0,.1);
+border-left:4px solid gold;
+font-weight:600;
+}
+
+.mission h2,
+.vision h2,
+.fire-section h2{
+text-align:center;
+font-size:3rem;
+margin-bottom:50px;
+}
+
+.mission-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.box{
+background:rgba(255,255,255,0.05);
+padding:40px;
+border-radius:25px;
+text-align:center;
+transition:.4s;
+}
+
+.box:hover{
+transform:translateY(-15px);
+box-shadow:0 0 30px cyan;
+}
+
+.box i{
+font-size:3rem;
+color:gold;
+margin-bottom:20px;
+}
+
+.box h3{
+margin-bottom:15px;
+}
+
+.box p{
+color:#ccc;
+line-height:1.8;
+}
+
+.vision-content,
+.fire-card{
+max-width:1000px;
+margin:auto;
+background:rgba(255,255,255,.05);
+padding:50px;
+border-radius:25px;
+line-height:2.2;
+font-size:1.15rem;
+}
+
+footer{
+text-align:center;
+padding:50px;
+background:#02040d;
+border-top:1px solid rgba(255,255,255,.1);
+}
+
+footer h2{
+font-size:2rem;
+color:gold;
+}
+
+footer p{
+margin-top:10px;
+color:#aaa;
+}
+
+.reveal{
+opacity:0;
+transform:translateY(100px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.founder-card{
+flex-direction:column;
+text-align:center;
+}
+
+.founder-image img{
+width:250px;
+height:250px;
+}
+
+}
+
+
+</style>
+
+<body>
+
+<div id="particles"></div>
+
+<section class="hero">
+
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+
+<div class="hero-content">
+
+<div class="logo-box">
+<img src="ezhuthukol.png" alt="Logo">
+</div>
+
+<h3>WELCOME TO</h3>
+
+<h1>
+EZHUTHUKOL
+</h1>
+
+<p class="tagline">
+Empowering Aspirants.
+Building Knowledge.
+Creating Future Leaders.
+</p>
+
+</div>
+
+</section>
+
+<section class="founder-section reveal">
+
+<div class="founder-card">
+
+<div class="founder-image">
+
+<img src="mugil3.png" alt="Founder">
+
+</div>
+
+<div class="founder-content">
+
+<h5>FOUNDER</h5>
+
+<h2>MUGILVANNAN</h2>
+
+<p>
+
+Every dream begins with knowledge.
+
+EZHUTHUKOL was created with a single mission:
+
+To help aspirants, students, and future achievers learn smarter, grow faster, and succeed with confidence.
+
+This platform is not just a website.
+
+It is a movement built for learners who refuse to quit.
+
+</p>
+
+<div class="quote">
+
+"Success is not gifted.
+It is earned through knowledge,
+discipline and consistency."
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="mission reveal">
+
+<h2>OUR MISSION</h2>
+
+<div class="mission-grid">
+
+<div class="box">
+
+<i class="fas fa-book-open"></i>
+
+<h3>Knowledge First</h3>
+
+<p>
+Deliver valuable educational content that improves understanding and develops intelligence.
+</p>
+
+</div>
+
+<div class="box">
+
+<i class="fas fa-brain"></i>
+
+<h3>Skill Growth</h3>
+
+<p>
+Train students to think smarter, solve faster and perform better.
+</p>
+
+</div>
+
+<div class="box">
+
+<i class="fas fa-trophy"></i>
+
+<h3>Success Path</h3>
+
+<p>
+Guide aspirants towards government exams, competitive exams and career growth.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="vision reveal">
+
+<h2>WHY EZHUTHUKOL ?</h2>
+
+<div class="vision-content">
+
+<p>
+
+🔥 Knowledge creates confidence.
+
+🔥 Confidence creates action.
+
+🔥 Action creates success.
+
+🔥 Success changes life.
+
+At EZHUTHUKOL we believe every student has hidden potential.
+
+Our goal is to unlock that potential and transform ordinary learners into extraordinary achievers.
+
+The future belongs to those who learn continuously.
+
+Start today.
+
+Grow every day.
+
+Win forever.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="fire-section reveal">
+
+<h2>THE FIRE OF LEARNING</h2>
+
+<div class="fire-card">
+
+<p>
+
+A winner is not born.
+
+A winner is built.
+
+Every page you read,
+every concept you understand,
+every test you complete,
+and every mistake you correct
+takes you one step closer to success.
+
+Your future self is waiting.
+
+Study today.
+Lead tomorrow.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>EZHUTHUKOL</h2>
+
+<p>
+Learn • Grow • Achieve
+</p>
+
+<p>
+Founder : Mugilvannan
+</p>
+
+</footer>
+
+<script>
+
+    const reveals=document.querySelectorAll(".reveal");
+
+window.addEventListener("scroll",()=>{
+
+reveals.forEach(sec=>{
+
+let top=sec.getBoundingClientRect().top;
+
+if(top<window.innerHeight-100){
+
+sec.classList.add("active");
+
+}
+
+});
+
+});
+
+const particles=document.getElementById("particles");
+
+for(let i=0;i<80;i++){
+
+const p=document.createElement("span");
+
+p.style.position="absolute";
+p.style.width="4px";
+p.style.height="4px";
+p.style.borderRadius="50%";
+p.style.background="white";
+
+p.style.left=Math.random()*100+"%";
+p.style.top=Math.random()*100+"%";
+
+p.style.opacity=Math.random();
+
+particles.appendChild(p);
+
+animate(p);
+
+}
+
+function animate(p){
+
+let duration=Math.random()*15000+5000;
+
+p.animate([
+
+{
+transform:"translateY(0px)"
+},
+
+{
+transform:"translateY(-1200px)"
+}
+
+],{
+
+duration:duration,
+iterations:Infinity
+
+});
+
+}
+
+
+</script>
+
+</body>
+</html>

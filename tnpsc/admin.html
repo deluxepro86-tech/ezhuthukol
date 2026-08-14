@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Admin Panel</title>
+
+<link rel="stylesheet"
+href="admin.css">
+
+</head>
+
+<body>
+
+<div class="admin-panel">
+
+<h1>
+TNPSC Admin Dashboard
+</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>Total Questions</h2>
+
+<h3 id="questionCount">
+0
+</h3>
+
+</div>
+
+<div class="card">
+
+<h2>Levels</h2>
+
+<h3>
+5
+</h3>
+
+</div>
+
+</div>
+
+<button id="addQuestionBtn">
+
+Add Question
+
+</button>
+
+<div id="questionList">
+
+</div>
+
+</div>
+
+<div class="form-box">
+
+<input
+id="questionInput"
+placeholder="Question">
+
+<input
+id="option1"
+placeholder="Option A">
+
+<input
+id="option2"
+placeholder="Option B">
+
+<input
+id="option3"
+placeholder="Option C">
+
+<input
+id="option4"
+placeholder="Option D">
+
+<input
+id="answerInput"
+placeholder="Correct Answer">
+
+<button id="saveQuestion">
+
+Save Question
+
+</button>
+
+</div>
+
+<button onclick="deleteQuestion(0)">
+
+Delete
+
+</button>
+
+<button onclick="exportQuestions()">
+
+Export Questions
+
+</button>
+
+<script src="questions.js"></script>
+<script src="admin.js"></script>
+
+</body>
+
+</html>

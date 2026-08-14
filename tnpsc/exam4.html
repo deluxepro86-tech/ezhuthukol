@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Ezhuthukol BrainLab
+    </title>
+
+    <link rel="stylesheet"
+        href="exam4.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         BACKGROUND EFFECTS
+    ========================== -->
+
+    <div class="bg-glow glow1"></div>
+    <div class="bg-glow glow2"></div>
+
+    <!-- =========================
+         INSTRUCTION MODAL
+    ========================== -->
+
+    <div id="instructionModal"
+        class="instruction-modal">
+
+        <div class="instruction-card">
+
+            <h1>
+                📋 Ezhuthukol BrainLab
+            </h1>
+
+            <div class="rule-box">
+
+                <p>✔ Total Questions : 100</p>
+
+                <p>✔ Pass Mark : 80 / 100</p>
+
+                <p>✔ Wrong Answer : -0.5</p>
+
+                <p>✔ Not Attended : -2</p>
+
+                <p>✔ Time : 3 Hours</p>
+
+                <p>✔ Auto Submit After Time End</p>
+
+                <p>✔ Pass To Unlock Next Level</p>
+
+                <p>✔ Do Not Refresh Page</p>
+
+            </div>
+
+            <button id="startExamBtn">
+
+                START EXAM
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="top-header">
+
+        <div class="logo-box">
+
+            <h1>
+                Ezhuthukol BrainLab
+            </h1>
+
+        </div>
+
+        <div class="timer-box">
+
+            ⏰
+
+            <span id="timer">
+
+                03:00:00
+
+            </span>
+
+        </div>
+
+        <div class="progress-section">
+
+            <div class="progress-text">
+
+                <span>
+                    Progress
+                </span>
+
+                <span id="progressCount">
+                    0%
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progressFill"></div>
+
+            </div>
+
+        </div>
+
+        <button id="submitBtn">
+
+            Submit Exam
+
+        </button>
+
+    </header>
+
+    <!-- =========================
+         MAIN EXAM AREA
+    ========================== -->
+
+    <main class="exam-wrapper">
+
+        <!-- QUESTION PANEL -->
+
+        <section class="question-panel">
+
+            <div class="panel-title">
+
+                QUESTION PAPER
+
+            </div>
+
+            <div id="questionContainer">
+
+            </div>
+
+        </section>
+
+        <!-- NAVIGATION PANEL -->
+
+        <aside class="navigation-panel">
+
+            <div class="nav-title">
+
+                QUESTION PALETTE
+
+            </div>
+
+            <div id="questionPalette">
+
+            </div>
+
+            <div class="legend-box">
+
+                <div class="legend-item">
+
+                    <span class="legend answered"></span>
+
+                    Answered
+
+                </div>
+
+                <div class="legend-item">
+
+                    <span class="legend notanswered"></span>
+
+                    Not Answered
+
+                </div>
+
+                <div class="legend-item">
+
+                    <span class="legend review"></span>
+
+                    Review Later
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+    <!-- =========================
+         OMR SHEET
+    ========================== -->
+
+    <section class="omr-fixed">
+
+        <div class="omr-header">
+
+            📝 OMR ANSWER SHEET
+
+        </div>
+
+        <div id="omrContainer">
+
+        </div>
+
+    </section>
+        <!-- =========================
+         RESULT MODAL
+    ========================== -->
+
+    <div id="resultModal">
+
+        <div class="result-card">
+
+            <h2>
+
+                EXAM RESULT
+
+            </h2>
+
+            <div class="result-body">
+
+                <p id="scoreText"></p>
+
+                <p id="correctText"></p>
+
+                <p id="wrongText"></p>
+
+                <p id="notAttendText"></p>
+
+                <p id="accuracyText"></p>
+
+                <p id="statusText"></p>
+
+            </div>
+
+            <div class="result-buttons">
+
+                <button id="closeResult">
+
+                    Close
+
+                </button>
+
+                <button id="restartExam">
+
+                    Restart Exam
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =========================
+         LOADER
+    ========================== -->
+
+    <div id="loader">
+
+        <div class="loader-ring"></div>
+
+    </div>
+
+    <!-- =========================
+         TOAST MESSAGE
+    ========================== -->
+
+    <div id="toast">
+
+        <span id="toastMessage">
+
+            Success
+
+        </span>
+
+    </div>
+
+    <!-- =========================
+         CONFIRM SUBMIT MODAL
+    ========================== -->
+
+    <div id="submitModal">
+
+        <div class="submit-card">
+
+            <h2>
+
+                Confirm Submission
+
+            </h2>
+
+            <p>
+
+                Are you sure you want to submit the exam?
+
+            </p>
+
+            <div class="submit-buttons">
+
+                <button id="confirmSubmit">
+
+                    YES SUBMIT
+
+                </button>
+
+                <button id="cancelSubmit">
+
+                    CANCEL
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =========================
+         LEVEL UNLOCK MODAL
+    ========================== -->
+
+    <div id="unlockModal">
+
+        <div class="unlock-card">
+
+            <h1>
+
+                🎉 LEVEL UNLOCKED
+
+            </h1>
+
+            <p id="unlockText">
+
+                Congratulations
+
+            </p>
+
+            <button id="nextLevelBtn">
+
+                GO NEXT LEVEL
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- =========================
+         AUDIO EFFECTS
+    ========================== -->
+
+    <audio
+        id="successSound">
+
+        <source
+            src="sounds/success.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <audio
+        id="failSound">
+
+        <source
+            src="sounds/fail.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <audio
+        id="clickSound">
+
+        <source
+            src="sounds/click.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- =========================
+         JAVASCRIPT FILES
+    ========================== -->
+
+    <script src="questions4.js"></script>
+
+    <script src="exam4.js"></script>
+
+</body>
+
+</html>
